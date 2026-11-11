@@ -8,6 +8,7 @@
 - `Trend trading` [ _Every trend breaks, we will definitely incur losses but the amount we will make will be disproportionally higher than losses_ ]
 - We are learning to swing trade our spot position. We are `Long Bias`. Hence, we are not trading 15min chart
 
+YT: https://www.youtube.com/watch?v=pUflMCUpVuo&list=PLHtuYb7r27pQ&index=1 
 
 ---
 

@@ -3,7 +3,9 @@
 ---
 ### Things we are learning
 
-- How to draw support and resistence level
+- How to draw support and resistance level
+
+YT: https://www.youtube.com/watch?v=xmDNxE6Sczs&list=PLHtuYb7r27pQ&index=2
 
 ---
 

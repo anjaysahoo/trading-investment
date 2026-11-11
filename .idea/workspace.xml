@@ -4,11 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ee773ca8-a10c-4945-ae70-b4c1a4e66282" name="Changes" comment="" />
+    <list default="true" id="ee773ca8-a10c-4945-ae70-b4c1a4e66282" name="Changes" comment="lesson-1">
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/003-the-art-of-moving-averages.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/img_17.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/img_18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/img_19.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/img_20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/img_21.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/img_22.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GLOSSARY.md" beforeDir="false" afterPath="$PROJECT_DIR$/GLOSSARY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NOTES.md" beforeDir="false" afterPath="$PROJECT_DIR$/NOTES.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RESOURCES.md" beforeDir="false" afterPath="$PROJECT_DIR$/RESOURCES.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tradermercury/notes/2026/education/002-trading-horizontally.md" beforeDir="false" afterPath="$PROJECT_DIR$/tradermercury/notes/2026/education/002-trading-horizontally.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tradermercury/notes/research/videos-dated.tsv" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/anjay.sahoo/personal/trading-investment" value="3LajwJLj78Ek5hHFxlFKHBpDbjO" />
+    </persistenceIdMap>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -31,23 +50,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3626499327261785" />
-      <entry key="MS500" value="3.5045620899085304" />
-      <entry key="S2" value="5.161106964517841" />
-      <entry key="S5" value="5.641734619545122" />
-      <entry key="S10" value="5.816823931442647" />
-      <entry key="S30" value="5.938017298303338" />
-      <entry key="S60" value="5.9688924846918905" />
-      <entry key="M2" value="5.985463495646012" />
-      <entry key="M5" value="6.208390158283693" />
-      <entry key="M10" value="8.447170653853235" />
-      <entry key="M15" value="11.800476574349828" />
-      <entry key="M30" value="19.960835128345998" />
-      <entry key="H1" value="27.758962976024172" />
-      <entry key="H2" value="33.19120911580069" />
-      <entry key="H4" value="36.40340949322862" />
-      <entry key="D1" value="39.37197187080474" />
-      <entry key="W1" value="39.90955513720714" />
+      <entry key="MS100" value="1.0000064610050372" />
+      <entry key="MS500" value="1.116405869552823" />
+      <entry key="S2" value="2.642978902032228" />
+      <entry key="S5" value="5.516434398104134" />
+      <entry key="S10" value="9.221451530975633" />
+      <entry key="S30" value="18.13600837981146" />
+      <entry key="S60" value="25.4989845208879" />
+      <entry key="M2" value="41.5477889674798" />
+      <entry key="M5" value="88.39491560303374" />
+      <entry key="M10" value="147.3565956182158" />
+      <entry key="M15" value="191.1599916934494" />
+      <entry key="M30" value="269.0005415138661" />
+      <entry key="H1" value="332.0745556833107" />
+      <entry key="H2" value="374.55849667687164" />
+      <entry key="H4" value="411.7063402327091" />
+      <entry key="D1" value="529.886808351754" />
+      <entry key="W1" value="579.9636239470348" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -69,23 +88,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2889755426326375" />
-      <entry key="MS500" value="3.4681664840135684" />
-      <entry key="S2" value="5.148129844712991" />
-      <entry key="S5" value="5.636101564627021" />
-      <entry key="S10" value="5.813927172624842" />
-      <entry key="S30" value="5.93703323042891" />
-      <entry key="S60" value="5.9683980982488505" />
-      <entry key="M2" value="5.985215563117479" />
-      <entry key="M5" value="6.208279672205386" />
-      <entry key="M10" value="8.447054260035536" />
-      <entry key="M15" value="11.800336048395536" />
-      <entry key="M30" value="19.9606867530263" />
-      <entry key="H1" value="27.75885096415882" />
-      <entry key="H2" value="33.19113984659646" />
-      <entry key="H4" value="36.40337092396792" />
-      <entry key="D1" value="39.371964835301156" />
-      <entry key="W1" value="39.90955411640728" />
+      <entry key="MS100" value="0.9592702318042814" />
+      <entry key="MS500" value="1.1068542808975035" />
+      <entry key="S2" value="2.6366812260044106" />
+      <entry key="S5" value="5.511151111393401" />
+      <entry key="S10" value="9.217120431619687" />
+      <entry key="S30" value="18.13324448388965" />
+      <entry key="S60" value="25.49701973532195" />
+      <entry key="M2" value="41.54608951723183" />
+      <entry key="M5" value="88.39338315604516" />
+      <entry key="M10" value="147.35524463170378" />
+      <entry key="M15" value="191.15876951080645" />
+      <entry key="M30" value="268.9996252537495" />
+      <entry key="H1" value="332.07396915149195" />
+      <entry key="H2" value="374.5581584957936" />
+      <entry key="H4" value="411.7061461690768" />
+      <entry key="D1" value="529.8867586897703" />
+      <entry key="W1" value="579.963615740963" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -93,6 +112,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3K2UeFfSl1lEIhLxol4UWZFT7xD" />
+  <component name="ProjectSessionTemplates">
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -105,6 +127,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/anjay.sahoo/personal/trading-investment",
@@ -115,19 +138,34 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ox.security.project.ox-ide.scanResults": "{\"version\":10,\"reports\":[{\"scanId\":\"52d857f9-2f71-4711-a353-45a241f580e3\",\"name\":\"trading-investment\",\"scanHash\":\"df9c436f53bd3df8aa525d2412098be513d9a3b8cf7e1810e48247ed8c00130e\",\"repoPath\":\"/Users/anjay.sahoo/personal/trading-investment\",\"branchName\":\"main\",\"issues\":[],\"fileHashes\":{\"tradermercury/2026/01-the-foundation-of-trading/transcript.md\":\"db1a34a863498878cd313bd1180cc5697874c397f059d38a0678b7c977a20920\",\".DS_Store\":\"ac7f2bfbf8d1ec948102fd4c159e12c936d1065920b6d78039b0b1639a6b3020\",\".cursor/\":\"\",\".idea/\":\"\",\"GLOSSARY.md\":\"1d42168479597e3f392e2b42d6ee2143a525f54d2db3c8b36ce96381907f3dba\",\"MISSION.md\":\"3948abb6f2afd110bdfd1e8bdf185a090fe46911b76a1dc447bffa73c05044f3\",\"NOTES.md\":\"810c58274efde868e2a697eae0893cfafd05829edc7d91e04605e565ff55604f\",\"RESOURCES.md\":\"cd922cf81fbb643d41504c13313f7a9bc5cd5dee5dea6b1c24a491e001160561\",\"lessons/\":\"\",\"reference/\":\"\"},\"createdAt\":1790759897493,\"ideInstanceId\":\"7866c1008ee79e0d\"}]}",
-    "settings.editor.selected.configurable": "vcs.Git"
+    "ox.security.project.ox-ide.scanResults": "{\"version\":10,\"reports\":[{\"scanId\":\"a69ff4ec-19bc-418c-b289-45cd8a69e4d8\",\"name\":\"trading-investment\",\"scanHash\":\"0c4d399a467ce547f3cd55f72cbb614f2d9440168cefc605956bd4a8d34f488f\",\"repoPath\":\"/Users/anjay.sahoo/personal/trading-investment\",\"branchName\":\"HEAD -> origin/main\",\"issues\":[],\"fileHashes\":{\".idea/workspace.xml\":\"391755a45858f928c2588b50f5148db85847fd827aa3968d5754940459250aeb\",\"GLOSSARY.md\":\"84c0c4f8feb211ca0034d59e85504924f6d997d074c2ce612ef9d8eabd54caf7\",\"NOTES.md\":\"9a0de60c9633e7fcb65264d56680cf16509f635070458250ccb8eb9ed97274a2\",\"RESOURCES.md\":\"034704c06ef7ef3345861506a80d6c7367baffafc7858dfffdea1f5b37a21f90\",\"tradermercury/notes/research/videos-dated.tsv\":\"\",\".DS_Store\":\"ac7f2bfbf8d1ec948102fd4c159e12c936d1065920b6d78039b0b1639a6b3020\",\".claude/\":\"\",\".cursor/\":\"\",\".idea/vcs.xml\":\"6323e12648862a0a96fc0d7877672817d6cd91e2c2a3c3d78f1090db23c6e88e\",\"CURRICULUM.md\":\"39e58977457ca3e679c80973a1d20317ec7597d3fb6d392be5ad684577995b10\",\"learning-records/\":\"\",\"lessons/0002-scan-relative-strength.html\":\"e8dd9b9a5acc20a684d5a4b63d935f463c13cab5eeed46ec77c9ceb77c66f982\",\"lessons/0003-snowball-trend-proxy.html\":\"fd35fbae0201cdd3d61f374a556b88bc1e9e653089f3e6ec45e16ed8ed34d0e9\",\"lessons/0004-same-trade-basket.html\":\"75e7e0e5f3ece13118cc625dd8b7f7abe951633211f1f8a2204d44da16ab031b\",\"reference/same-trade-basket.html\":\"b206bc833dce1e2afce92cbee07db5647c0c468c4b9e61085fc360e9805ab8b1\",\"reference/scan-relative-strength.html\":\"c5eb3aa14a92d7faef721f43d6a2c2aa1efd8493e1a894cdef9cb275aab94e38\",\"reference/trend-proxy.html\":\"190515310e51a08854033b34a42bc3b692c8f7db92c15d4f535cd89acdb57ed1\",\"tradermercury/agentic-ide-markdown/\":\"\",\"tradermercury/site/zz-bad.html\":\"ea84116c788013b2899c0e7b67b1ac67eb8276c74a21b9afe5e2091b3ead6d04\"},\"createdAt\":1791128013395,\"ideInstanceId\":\"7866c1008ee79e0d\",\"kind\":\"repository\",\"hasFullScanBaseline\":false}]}",
+    "settings.editor.selected.configurable": "com.intellij.air.settings.mcpServers"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/.claude" />
       <recent name="$PROJECT_DIR$/tradermercury/2026/01-the-foundation-of-trading" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="trading-investment" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="trading-investment" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>
@@ -138,12 +176,51 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1790755250930</updated>
-      <workItem from="1790755252265" duration="4961000" />
+      <workItem from="1790755252265" duration="12717000" />
+      <workItem from="1790786400736" duration="45648000" />
+      <workItem from="1791173141364" duration="7405000" />
+      <workItem from="1793699318361" duration="521000" />
+      <workItem from="1794220696588" duration="909000" />
+      <workItem from="1794370969998" duration="493000" />
+      <workItem from="1794371571850" duration="1205000" />
     </task>
+    <task id="LOCAL-00001" summary="first lesson">
+      <option name="closed" value="true" />
+      <created>1790760295479</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1790760295479</updated>
+    </task>
+    <task id="LOCAL-00002" summary="lesson-1">
+      <option name="closed" value="true" />
+      <created>1790760436971</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1790760436971</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first lesson" />
+    <MESSAGE value="lesson-1" />
+    <option name="LAST_COMMIT_MESSAGE" value="lesson-1" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

@@ -52,3 +52,46 @@ Prioritise strong, uptrending assets. Strength attracts strength. Buy strength, 
 **Long-biased**:
 Trading only long — swing/spot positions targeting new all-time highs. Downtrends are
 mostly ignored (only watched for a possible future reversal).
+
+## The Scan
+
+**4-second scan**:
+Spacebar through a liquid-coin list; give each chart the 4-second read; discard downtrends
+and chop instantly. You're not analysing, you're *discarding* down to a handful of leaders.
+
+**Relative strength**:
+A coin's move measured against BTC (the ratio COIN ÷ BTC), not against the dollar. Rising
+ratio = outperformer. "Neutral > down" — flat while BTC falls is quiet outperformance.
+
+**Outperformer / laggard**:
+Outperformer beats BTC on the ratio (rises faster, holds better). Laggard can be green in
+USD yet still lose ground to BTC — cut it.
+
+**Exit liquidity**:
+Late buyers whose orders let earlier holders sell into strength. Chasing illiquid, wicky,
+pump/shill coins makes *you* the exit liquidity — the bagholder.
+
+**Watchlist**:
+The ranked ~5-coin output of the bi-weekly scan: the current strongest, most liquid uptrends
+worth setting triggers on.
+
+## Trends Across Timeframes
+
+**Snowball → snowman**:
+Trends start on low timeframes and compound upward (4H → daily → weekly). Weakness snowballs
+the same way. A real higher-timeframe turn always appears on lower timeframes first.
+
+**200s / 200s cloud**:
+The 200 MA and 200 EMA read together as one band. Price above and bouncing = uptrend on that
+timeframe. Not respected in sideways price.
+
+**Trend proxy (portrayal)**:
+Using a lower timeframe's 200s to portray the next higher trend: 4H 200s portray the daily,
+daily 200s portray the weekly.
+
+**Scaling assumptions**:
+Upgrading your trend view one rung at a time as each timeframe's 200s is reclaimed — never
+leaping from a 4H reclaim to a weekly-bull call.
+
+**Parabolic trend portrayal**:
+A coin running so hot it only respects 15m/1H 200s. Too fast for bi-weekly set-and-forget.
