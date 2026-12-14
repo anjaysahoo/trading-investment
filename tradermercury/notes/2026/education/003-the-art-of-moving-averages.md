@@ -1,4 +1,4 @@
-# The Art of Moving Averages
+ # The Art of Moving Averages
 
 
 

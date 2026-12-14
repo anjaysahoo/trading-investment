@@ -54,7 +54,7 @@ As per Mercury whatever we can see visibly on daily can be considered as current
 ![img_7.png](img_7.png)
 
 
-3. 
+3.  
 - This is chart is very bad because we are breaking from multi-year range, which is not at all good
 - It is now at infancy of bearish momentum on larger time frame
 ![img_8.png](img_8.png)
